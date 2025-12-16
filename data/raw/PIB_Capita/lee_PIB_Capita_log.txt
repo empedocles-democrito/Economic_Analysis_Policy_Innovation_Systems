@@ -1,0 +1,100 @@
+[2025-10-20 17:23:56] 
+🔹 Descargando PIB Nominal (US$) (NY.GDP.PCAP.CD)...
+
+[2025-10-20 17:24:46] 
+🔹 Descargando PIB Nominal (US$) (NY.GDP.PCAP.CD)...
+
+[2025-10-20 17:24:46] ✅ AUS guardado (28 registros)
+[2025-10-20 17:24:46] ✅ AUT guardado (28 registros)
+[2025-10-20 17:24:47] ✅ BEL guardado (28 registros)
+[2025-10-20 17:24:48] ✅ CAN guardado (28 registros)
+[2025-10-20 17:24:48] ✅ CHL guardado (28 registros)
+[2025-10-20 17:24:49] ✅ COL guardado (28 registros)
+[2025-10-20 17:24:49] ✅ CZE guardado (28 registros)
+[2025-10-20 17:24:50] ✅ DNK guardado (28 registros)
+[2025-10-20 17:24:50] ✅ EST guardado (28 registros)
+[2025-10-20 17:24:51] ✅ FIN guardado (28 registros)
+[2025-10-20 17:24:52] ✅ FRA guardado (28 registros)
+[2025-10-20 17:24:52] ✅ DEU guardado (28 registros)
+[2025-10-20 17:24:53] ✅ GRC guardado (28 registros)
+[2025-10-20 17:24:53] ✅ HUN guardado (28 registros)
+[2025-10-20 17:24:54] ✅ ISL guardado (28 registros)
+[2025-10-20 17:24:54] ✅ IRL guardado (28 registros)
+[2025-10-20 17:24:55] ✅ ISR guardado (28 registros)
+[2025-10-20 17:24:55] ✅ ITA guardado (28 registros)
+[2025-10-20 17:24:56] ✅ JPN guardado (28 registros)
+[2025-10-20 17:24:56] ✅ KOR guardado (28 registros)
+[2025-10-20 17:24:57] ✅ LVA guardado (28 registros)
+[2025-10-20 17:24:57] ✅ LTU guardado (28 registros)
+[2025-10-20 17:24:58] ✅ LUX guardado (28 registros)
+[2025-10-20 17:24:59] ✅ MEX guardado (28 registros)
+[2025-10-20 17:24:59] ✅ NLD guardado (28 registros)
+[2025-10-20 17:25:00] ✅ NZL guardado (28 registros)
+[2025-10-20 17:25:02] ✅ NOR guardado (28 registros)
+[2025-10-20 17:25:03] ✅ POL guardado (28 registros)
+[2025-10-20 17:25:03] ✅ PRT guardado (28 registros)
+[2025-10-20 17:25:04] ✅ SVK guardado (28 registros)
+[2025-10-20 17:25:04] ✅ SVN guardado (28 registros)
+[2025-10-20 17:25:05] ✅ ESP guardado (28 registros)
+[2025-10-20 17:25:05] ✅ SWE guardado (28 registros)
+[2025-10-20 17:25:06] ✅ CHE guardado (28 registros)
+[2025-10-20 17:25:06] ✅ TUR guardado (28 registros)
+[2025-10-20 17:25:07] ✅ GBR guardado (28 registros)
+[2025-10-20 17:25:13] ✅ USA guardado (28 registros)
+[2025-10-20 17:25:14] 
+✅ PIB Nominal (US$) guardado progresivamente en hoja 'PIB_Nominal_USD'
+
+[2025-10-20 17:25:14] 
+🔹 Descargando PIB PPP (constantes) (NY.GDP.PCAP.PP.KD)...
+
+[2025-10-20 17:25:14] ✅ AUS guardado (28 registros)
+[2025-10-20 17:25:15] ✅ AUT guardado (28 registros)
+[2025-10-20 17:25:25] ⚠️ Error en intento 1 para BEL: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=10)
+[2025-10-20 17:25:33] ✅ BEL guardado (28 registros)
+[2025-10-20 17:25:34] ✅ CAN guardado (28 registros)
+[2025-10-20 17:25:44] ⚠️ Error en intento 1 para CHL: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=10)
+[2025-10-20 17:25:47] ✅ CHL guardado (28 registros)
+[2025-10-20 17:25:47] ✅ COL guardado (28 registros)
+[2025-10-20 17:25:48] ✅ CZE guardado (28 registros)
+[2025-10-20 17:25:49] ✅ DNK guardado (28 registros)
+[2025-10-20 17:25:50] ✅ EST guardado (28 registros)
+[2025-10-20 17:25:50] ✅ FIN guardado (28 registros)
+[2025-10-20 17:25:51] ✅ FRA guardado (28 registros)
+[2025-10-20 17:25:51] ✅ DEU guardado (28 registros)
+[2025-10-20 17:25:52] ✅ GRC guardado (28 registros)
+[2025-10-20 17:25:53] ✅ HUN guardado (28 registros)
+[2025-10-20 17:25:53] ✅ ISL guardado (28 registros)
+[2025-10-20 17:25:54] ✅ IRL guardado (28 registros)
+[2025-10-20 17:25:54] ✅ ISR guardado (28 registros)
+[2025-10-20 17:25:55] ✅ ITA guardado (28 registros)
+[2025-10-20 17:25:55] ✅ JPN guardado (28 registros)
+[2025-10-20 17:25:56] ✅ KOR guardado (28 registros)
+[2025-10-20 17:25:57] ✅ LVA guardado (28 registros)
+[2025-10-20 17:25:57] ✅ LTU guardado (28 registros)
+[2025-10-20 17:26:08] ⚠️ Error en intento 1 para LUX: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=10)
+[2025-10-20 17:26:20] ⚠️ Error en intento 2 para LUX: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=10)
+[2025-10-20 17:26:25] ✅ LUX guardado (28 registros)
+[2025-10-20 17:26:26] ✅ MEX guardado (28 registros)
+[2025-10-20 17:26:26] ✅ NLD guardado (28 registros)
+[2025-10-20 17:26:27] ✅ NZL guardado (28 registros)
+[2025-10-20 17:26:28] ✅ NOR guardado (28 registros)
+[2025-10-20 17:26:28] ✅ POL guardado (28 registros)
+[2025-10-20 17:26:29] ✅ PRT guardado (28 registros)
+[2025-10-20 17:26:30] ✅ SVK guardado (28 registros)
+[2025-10-20 17:26:40] ⚠️ Error en intento 1 para SVN: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=10)
+[2025-10-20 17:26:46] ✅ SVN guardado (28 registros)
+[2025-10-20 17:26:47] ✅ ESP guardado (28 registros)
+[2025-10-20 17:26:47] ✅ SWE guardado (28 registros)
+[2025-10-20 17:26:48] ✅ CHE guardado (28 registros)
+[2025-10-20 17:26:48] ✅ TUR guardado (28 registros)
+[2025-10-20 17:26:49] ✅ GBR guardado (28 registros)
+[2025-10-20 17:26:50] ✅ USA guardado (28 registros)
+[2025-10-20 17:26:50] 
+✅ PIB PPP (constantes) guardado progresivamente en hoja 'PIB_PPP_Constantes'
+
+[2025-10-20 17:26:50] 
+✅ Archivo actualizado en tiempo real en:
+/Users/rgarrido/Documents/Investigacion/Value of Logistics/Dynamic_Analysis_MIO/Datos/PIB_Capita/PIB_per_capita_OECD_1995_2022.xlsx
+
+[2025-10-20 17:26:50] 📄 Log guardado en: /Users/rgarrido/Documents/Investigacion/Value of Logistics/Dynamic_Analysis_MIO/Datos/PIB_Capita/lee_PIB_Capita_log.txt
+
